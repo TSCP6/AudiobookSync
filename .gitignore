@@ -11,3 +11,10 @@
 !/app/*.py
 !/tests/
 !/tests/test_*.py
+!/LICENSE
+!/docs/
+!/docs/images/
+!/docs/images/*.png
+!/docs/images/*.jpg
+!/docs/images/*.webp
+!/docs/images/*.gif
