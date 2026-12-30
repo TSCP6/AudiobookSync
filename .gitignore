@@ -1,0 +1,13 @@
+# Only source, entry points, tests and docs belong in this repository.
+*
+!/.gitignore
+!/README.md
+!/install.py
+!/install.cmd
+!/start.cmd
+!/cli.cmd
+!/requirements*.txt
+!/app/
+!/app/*.py
+!/tests/
+!/tests/test_*.py
